@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+</head>
+<body>
+
+<form action="" method="post" autocomplete="off">
+
+<fieldset>
+<legend>Register Page</legend>
+
+<!-- Name -->
+<label for="Firstname">Name:</label>
+<input
+type="text"
+name="Firstname"
+id="Firstname"
+required
+minlength="3"
+maxlength="30"
+pattern="[A-Za-z ]+"
+title="Name should contain only alphabets">
+<br><br>
+
+<!-- Email -->
+<label for="email">Email:</label>
+<input
+type="email"
+name="email"
+id="email"
+required>
+<br><br>
+
+<!-- Phone -->
+<label for="phone">Phone Number:</label>
+<input
+type="tel"
+name="phone"
+id="phone"
+required
+pattern="[0-9]{10}"
+title="Enter a valid 10-digit phone number">
+<br><br>
+
+<!-- Password -->
+<label for="pas">Password:</label>
+<input
+type="password"
+name="pas"
+id="pas"
+required
+minlength="8"
+pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}"
+title="Minimum 8 characters with one uppercase, one lowercase and one number">
+<br><br>
+
+<!-- DOB -->
+<label for="dob">DOB:</label>
+<input
+type="date"
+name="dob"
+id="dob"
+required>
+<br><br>
+
+<!-- Address -->
+<label for="Address">Address:</label>
+<textarea
+name="Address"
+id="Address"
+rows="4"
+cols="30"
+required></textarea>
+<br><br>
+
+<!-- Gender -->
+<label>Gender:</label>
+
+<input
+type="radio"
+name="gender"
+id="male"
+value="Male"
+required>
+<label for="male">Male</label>
+
+<input
+type="radio"
+name="gender"
+id="female"
+value="Female">
+<label for="female">Female</label>
+
+<input
+type="radio"
+name="gender"
+id="others"
+value="Others">
+<label for="others">Others</label>
+
+<br><br>
+
+<!-- Subjects -->
+<label>Subject:</label>
+
+<input type="checkbox" name="subject" id="java" value="JAVA">
+<label for="java">JAVA</label>
+
+<input type="checkbox" name="subject" id="python" value="PYTHON">
+<label for="python">PYTHON</label>
+
+<input type="checkbox" name="subject" id="webtech" value="WEBTECH">
+<label for="webtech">WEBTECH</label>
+
+<input type="checkbox" name="subject" id="sql" value="SQL">
+<label for="sql">SQL</label>
+
+<br><br>
+
+<!-- CV -->
+<label for="CV">CV:</label>
+<input
+type="file"
+name="CV"
+id="CV"
+required>
+<br><br>
+
+<!-- LinkedIn -->
+<label for="Linkedin">LinkedIn:</label>
+<input
+type="url"
+name="Linkedin"
+id="Linkedin"
+required
+placeholder="https://www.linkedin.com/in/username">
+<br><br>
+
+<!-- Formal Dress -->
+<label for="Formaldress">Formal Dress:</label>
+
+<select
+name="Formaldress"
+id="Formaldress"
+required>
+
+<option value="">--Select--</option>
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+
+</select>
+
+<br><br>
+
+<!-- Buttons -->
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</fieldset>
+
+</form>
+
+</body>
+</html>
