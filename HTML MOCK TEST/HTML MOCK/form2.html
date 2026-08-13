@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+
+    <style>
+      
+  
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            width: 100%;
+            background-color: black;
+        }
+
+        .container{
+            width:700px;
+            background-color: rgb(36, 113, 113);
+           color: white;
+            padding:50px 50px;
+           
+        }
+
+        h1{
+            text-align:center;
+            margin-bottom:50px;
+            font-size:40px;
+        }
+
+        .row{
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:15px;
+        }
+
+        .group{
+            width:100%;
+            height: 100%;
+        }
+
+        label{
+            font-size:20px;
+        }
+
+        input,
+        select{
+            width:120px;
+            margin-left:10px;
+        }
+
+        .full{
+            margin:15px 0;
+        }
+
+        .full input{
+            width:auto;
+            margin-left:8px;
+        }
+
+        .buttons{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        button{
+            background:rgb(214, 110, 31);
+            color:white;
+            padding:10px 20px;
+            margin: 10px;
+            font-size:16px;
+            border-radius:3px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Application Form</h1>
+
+    <div class="row">
+        <div class="group">
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname">
+        </div>
+
+        <div class="group">
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="group">
+            <label for="dob">Date of birth:</label>
+            <input type="date" id="dob" name="dob">
+        </div>
+
+        <div class="group">
+            <label for="Age">Age:</label>
+            <input type="number" id="Age">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="group">
+            <label for="Gender">Gender:</label>
+
+            <select>
+                <option id="Gender">Male </option>
+                <option id="Gender">Female</option>
+                <option id="Gender">Other</option>
+            </select>
+        </div>
+
+        <div class="group">
+            <label for="email">Email Address:</label>
+            <input type="email" name="email" id="email">
+        </div>
+    </div>
+
+    <div class="full">
+        <label for="pos">Positions Available:</label>
+
+        <input type="radio" name="pos" id="pos"> Junior Developer 
+
+        <input type="radio" name="pos" id="pos"> Mid-level Developer
+
+        <input type="radio" name="pos" id="pos"> Senior Developer
+    </div>
+
+    <div class="full">
+        <label for="Planguage">Programming Languages:</label>
+
+        <input type="checkbox" name="Planguage" id="Planguage"> Java
+
+        <input type="checkbox" name="Planguage" id="Planguage"> JavaScript
+
+        <input type="checkbox" name="Planguage" id="Planguage"> Python
+    </div>
+
+    <div class="row">
+        <div class="group">
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password">
+        </div>
+
+        <div class="group">
+            <label for="cpassword">Confirm Password:</label>
+            <input type="password" name="cpassword" id="cpassword">
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </div>
+
+</div>
+
+</body>
+</html>
